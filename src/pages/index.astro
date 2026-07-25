@@ -1,0 +1,159 @@
+---
+const siteTitle = "TechRezt";
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>{siteTitle}</title>
+	</head>
+	<body>
+		<main class="hero-container">
+			<div class="character-wrapper">
+				<img src="/techrezt.png" alt="TechRezt Penguin" class="penguin-img" />
+			</div>
+			
+			<h1 class="title">THE LEGEND OF <br /><span class="brand-name">TechRezt</span></h1>
+			
+			<div class="nav-buttons">
+				<a href="/movie" class="btn btn-navy">WATCH THE MOVIE</a>
+				<a href="/videos" class="btn btn-midnight">MP4 VIDEO VAULT</a>
+				<a href="/roster" class="btn btn-deepblue">CHARACTER ROSTER</a>
+			</div>
+		</main>
+
+		<footer>
+			<p>© TechRezt</p>
+		</footer>
+	</body>
+</html>
+
+<style>
+	:root {
+		--bg: #070a12;
+		--border: #1e293b;
+		--text: #f8fafc;
+	}
+
+	body {
+		background-color: var(--bg);
+		color: var(--text);
+		font-family: system-ui, -apple-system, sans-serif;
+		margin: 0;
+		padding: 0;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+		min-height: 100vh;
+		text-align: center;
+	}
+
+	.hero-container {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		width: 100%;
+		max-width: 480px;
+		padding: 2rem;
+		box-sizing: border-box;
+	}
+
+	.character-wrapper {
+		margin-bottom: 1rem;
+	}
+
+	.penguin-img {
+		width: 220px;
+		height: auto;
+		filter: drop-shadow(0 10px 25px rgba(15, 23, 42, 0.8));
+		animation: float 3s ease-in-out infinite;
+	}
+
+	@keyframes float {
+		0%, 100% { transform: translateY(0); }
+		50% { transform: translateY(-8px); }
+	}
+
+	.title {
+		font-size: 2rem;
+		font-weight: 900;
+		margin: 0 0 2.5rem 0;
+		line-height: 1.15;
+		letter-spacing: -0.5px;
+		color: #94a3b8;
+	}
+
+	.brand-name {
+		color: #f8fafc;
+		font-size: 2.8rem;
+		display: inline-block;
+		margin-top: 0.2rem;
+		letter-spacing: -1px;
+	}
+
+	.nav-buttons {
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
+		width: 100%;
+	}
+
+	.btn {
+		padding: 1.1rem 1.5rem;
+		border-radius: 12px;
+		text-decoration: none;
+		font-weight: 800;
+		font-size: 0.95rem;
+		letter-spacing: 1px;
+		transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+		box-sizing: border-box;
+		display: block;
+		text-align: center;
+		color: #f8fafc;
+		border: 1px solid #1e293b;
+	}
+
+	.btn:hover {
+		transform: translateY(-2px);
+	}
+
+	/* Dark Blue Gradients matching the theme */
+	.btn-navy {
+		background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+		box-shadow: 0 4px 15px rgba(15, 23, 42, 0.6);
+	}
+	.btn-navy:hover {
+		border-color: #3b82f6;
+		box-shadow: 0 6px 20px rgba(30, 41, 59, 0.8);
+	}
+
+	.btn-midnight {
+		background: linear-gradient(180deg, #172554 0%, #0e172a 100%);
+		box-shadow: 0 4px 15px rgba(14, 23, 42, 0.6);
+	}
+	.btn-midnight:hover {
+		border-color: #2563eb;
+		box-shadow: 0 6px 20px rgba(23, 37, 84, 0.8);
+	}
+
+	.btn-deepblue {
+		background: linear-gradient(180deg, #0f172a 0%, #020617 100%);
+		box-shadow: 0 4px 15px rgba(2, 6, 23, 0.6);
+	}
+	.btn-deepblue:hover {
+		border-color: #1d4ed8;
+		box-shadow: 0 6px 20px rgba(15, 23, 42, 0.8);
+	}
+
+	footer {
+		position: absolute;
+		bottom: 1.5rem;
+		color: #334155;
+		font-size: 0.85rem;
+		font-weight: 500;
+	}
+</style>
